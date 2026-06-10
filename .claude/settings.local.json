@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(pdf)",
+      "Skill(pdf:*)",
+      "Bash(npm run *)",
+      "Bash(timeout 5)",
+      "Bash(npx vite *)",
+      "Bash(mv make_doc.js make_doc.cjs)",
+      "Bash(node make_doc.cjs)",
+      "Bash(npm install *)",
+      "Bash(dir \"C:\\\\Users\\\\Igor\\\\Проект\\\\МАГИСТРАТУРА\\\\2 семестр\\\\Филиппович средний\\\\LR4\\\\НС_Обратного_Распространения_Теория.docx\")"
+    ]
+  }
+}

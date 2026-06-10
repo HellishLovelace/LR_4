@@ -1,0 +1,24 @@
+# Local n8n runtime data: database, credentials, logs.
+n8n_data/
+
+# Local npm/npx cache from earlier runs.
+.npm-cache/
+
+# Local environment overrides and secrets.
+.env
+
+# Logs and temporary files.
+*.log
+*.tmp
+
+# Frontend dependencies and build output.
+node_modules/
+dist/
+.vite/
+.vite-temp/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Local screenshots / visual QA artifacts.
+frontend-screenshot.png
